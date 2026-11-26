@@ -1,7 +1,11 @@
+<<<<<<<< Updated upstream:animations.css
 /* ============================================================ */
 /* KEYFRAME ANIMATIONS                                          */
 /* ============================================================ */
 
+========
+/* Keyframe Animations */
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
 @keyframes float {
     0% {
         transform: translateY(0px);
@@ -70,6 +74,18 @@
     }
 }
 
+<<<<<<<< Updated upstream:animations.css
+========
+@keyframes typewriter {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
 @keyframes blink {
     0%, 100% {
         opacity: 1;
@@ -79,6 +95,7 @@
     }
 }
 
+<<<<<<<< Updated upstream:animations.css
 @keyframes fillBar {
     from {
         width: 0;
@@ -188,6 +205,9 @@
 /* ANIMATION CLASSES                                            */
 /* ============================================================ */
 
+========
+/* Animation Classes */
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
 .fade-in-up {
     animation: fadeInUp 0.8s ease-out forwards;
 }
@@ -216,19 +236,27 @@
     animation-delay: 0.6s;
 }
 
+<<<<<<<< Updated upstream:animations.css
 /* ============================================================ */
 /* TYPEWRITER EFFECT                                            */
 /* ============================================================ */
 
+========
+/* Typewriter Effect */
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
 .typewriter-text::after {
     content: '|';
     animation: blink 1s infinite;
 }
 
+<<<<<<<< Updated upstream:animations.css
 /* ============================================================ */
 /* SECTION ENTRANCE ANIMATIONS                                  */
 /* ============================================================ */
 
+========
+/* Section Entrance Animations */
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
 .section-title, .section-subtitle {
     opacity: 0;
 }
@@ -237,18 +265,35 @@
     animation: fadeInUp 0.8s ease-out forwards;
 }
 
+<<<<<<<< Updated upstream:animations.css
 /* ============================================================ */
 /* SKILL BAR ANIMATION                                          */
 /* ============================================================ */
 
+========
+/* Skill Bar Animation */
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
 .skill-progress.animated {
     animation: fillBar 1.5s ease-out forwards;
 }
 
+<<<<<<<< Updated upstream:animations.css
 /* ============================================================ */
 /* PROJECT CARD HOVER EFFECTS                                   */
 /* ============================================================ */
 
+========
+@keyframes fillBar {
+    from {
+        width: 0;
+    }
+    to {
+        width: var(--target-width);
+    }
+}
+
+/* Project Card Hover Effects */
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
 .project-card {
     transform: perspective(1000px) rotateX(0) rotateY(0);
     transition: transform 0.5s ease, box-shadow 0.5s ease;
@@ -258,10 +303,14 @@
     transform: perspective(1000px) rotateX(5deg) rotateY(5deg);
 }
 
+<<<<<<<< Updated upstream:animations.css
 /* ============================================================ */
 /* BUTTON RIPPLE EFFECT                                         */
 /* ============================================================ */
 
+========
+/* Button Ripple Effect */
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
 .btn-primary, .btn-secondary {
     position: relative;
     overflow: hidden;
@@ -286,10 +335,29 @@
     animation: ripple 1s ease-out;
 }
 
+<<<<<<<< Updated upstream:animations.css
 /* ============================================================ */
 /* LOADING ANIMATION FOR STATS                                  */
 /* ============================================================ */
 
+========
+@keyframes ripple {
+    0% {
+        transform: scale(0, 0);
+        opacity: 0.5;
+    }
+    20% {
+        transform: scale(25, 25);
+        opacity: 0.3;
+    }
+    100% {
+        transform: scale(40, 40);
+        opacity: 0;
+    }
+}
+
+/* Loading Animation for Stats */
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
 .stat-number.loading::after {
     content: '';
     display: inline-block;
@@ -302,16 +370,52 @@
     margin-left: 5px;
 }
 
+<<<<<<<< Updated upstream:animations.css
 /* ============================================================ */
 /* RESOURCES ANIMATIONS                                        */
 /* ============================================================ */
 
 /* Certification Cards */
 .certification-card {
+========
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Form Input Focus Animation */
+.form-group {
+    position: relative;
+}
+
+.form-group input:focus + .floating-label,
+.form-group textarea:focus + .floating-label {
+    top: -10px;
+    left: 10px;
+    font-size: 0.8rem;
+    color: var(--primary-color);
+    background-color: white;
+    padding: 0 5px;
+}
+
+.floating-label {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    color: var(--gray-color);
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+/* Blog Animations */
+.blog-card {
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
     opacity: 0;
     transform: translateY(30px);
 }
 
+<<<<<<<< Updated upstream:animations.css
 .certification-card.animated {
     animation: fadeInUp 0.8s ease-out forwards;
 }
@@ -340,6 +444,34 @@
 .download-card:nth-child(3) { animation-delay: 0.4s; }
 
 /* Publication Cards */
+========
+.blog-card.animated {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.blog-card:nth-child(2) { animation-delay: 0.2s; }
+.blog-card:nth-child(3) { animation-delay: 0.4s; }
+.blog-card:nth-child(4) { animation-delay: 0.6s; }
+.blog-card:nth-child(5) { animation-delay: 0.8s; }
+.blog-card:nth-child(6) { animation-delay: 1s; }
+
+@keyframes slideInUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.blog-cta {
+    animation: slideInUp 0.8s ease-out 1.2s both;
+}
+
+/* Publications Animations */
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
 .publication-card {
     opacity: 0;
     transform: translateX(-30px);
@@ -360,7 +492,48 @@
 .publication-card:nth-child(5) { animation-delay: 0.8s; }
 .publication-card:nth-child(6) { animation-delay: 1s; }
 
+<<<<<<<< Updated upstream:animations.css
 /* Publication Title Hover Effect */
+========
+.stat-card {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.stat-card.animated {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.stat-card:nth-child(2) { animation-delay: 0.3s; }
+.stat-card:nth-child(3) { animation-delay: 0.6s; }
+.stat-card:nth-child(4) { animation-delay: 0.9s; }
+
+/* Citation counter animation */
+@keyframes countUp {
+    from {
+        content: "0";
+    }
+}
+
+.stat-number {
+    display: inline-block;
+}
+
+.stat-number::after {
+    content: attr(data-count);
+}
+
+/* Smooth metric transitions */
+.publication-metrics .metric {
+    transition: transform 0.3s ease;
+}
+
+.publication-card:hover .publication-metrics .metric {
+    transform: translateY(-3px);
+}
+
+/* Typewriter effect for publication titles on hover */
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
 .publication-title {
     position: relative;
 }
@@ -376,12 +549,24 @@
     animation: expandWidth 0.5s ease-out forwards;
 }
 
+<<<<<<<< Updated upstream:animations.css
 /* Stat Cards */
 .stat-card {
+========
+@keyframes expandWidth {
+    to {
+        width: 100%;
+    }
+}
+
+/* Certifications Animations */
+.certification-card {
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
     opacity: 0;
     transform: translateY(30px);
 }
 
+<<<<<<<< Updated upstream:animations.css
 .stat-card.animated {
     animation: fadeInUp 0.8s ease-out forwards;
 }
@@ -392,10 +577,25 @@
 
 /* Blog Cards */
 .blog-card {
+========
+.certification-card.animated {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.certification-card:nth-child(2) { animation-delay: 0.1s; }
+.certification-card:nth-child(3) { animation-delay: 0.2s; }
+.certification-card:nth-child(4) { animation-delay: 0.3s; }
+.certification-card:nth-child(5) { animation-delay: 0.4s; }
+.certification-card:nth-child(6) { animation-delay: 0.5s; }
+
+/* Downloads Animations */
+.download-card {
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
     opacity: 0;
     transform: translateY(30px);
 }
 
+<<<<<<<< Updated upstream:animations.css
 .blog-card.animated {
     animation: fadeInUp 0.8s ease-out forwards;
 }
@@ -493,4 +693,16 @@ body {
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
+========
+.download-card.animated {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.download-card:nth-child(2) { animation-delay: 0.2s; }
+.download-card:nth-child(3) { animation-delay: 0.4s; }
+
+/* Certifications hover effect */
+.certification-card:hover {
+    transform: translateY(-10px) scale(1.02);
+>>>>>>>> Stashed changes:personal_portfolio/animations.css
 }
